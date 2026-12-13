@@ -18,7 +18,7 @@ I make things happen.
 
 - <img src="assets/icons/martialarts.jpg" height="16" alt=""> **Tech Lead & VP @ [UofC Martial Arts Club](https://uofcmartialarts.com)**: built the club's website and member platform for sign-ups, payments and check-ins
 - <img src="assets/icons/techstart.png" height="16" alt=""> **Website Developer @ [Tech Start UCalgary](https://techstartucalgary.com)**: building the Tech Start Hackathon 2026 website and migrating the club's site to React
-- **Outreach Executive @ Computer Science Undergraduate Society (CSUS)**
+- <img src="assets/icons/csus.png" height="16" alt=""> **Outreach Executive @ [Computer Science Undergraduate Society (CSUS)](https://csus.club)**
 
 ## In the news
 
